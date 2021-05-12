@@ -1,6 +1,6 @@
 Cada identificação tem seu algorítimo, segue os links de como gera-las.
-1. CPF
-1. CNPJ
+1. [CPF](https://www.geradorcpf.com/algoritmo_do_cpf.htm)
+1. [CNPJ](https://www.geradorcnpj.com/algoritmo_do_cnpj.htm)
 1. [IE-AC](http://www.sintegra.gov.br/Cad_Estados/cad_AC.html)
 1. [IE-AL](http://www.sintegra.gov.br/Cad_Estados/cad_AL.html)
 1. [IE-AM](http://www.sintegra.gov.br/Cad_Estados/cad_AM.html)
